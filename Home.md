@@ -8,4 +8,11 @@
 - Read about ELN in the link provided in the assignment.
 - Went through tcp.cc in ns-2 and found the place where ELN bit is being checked. 
 
+### Week 2 (March 14 - 20, 2017)
+
+- Found out the code section (in snoop.cc) which will set the ELN bit according to the reason for packet loss in ns-2.
+- Read the recv method which receives the packet from either Transport layer or Network and calls the appropriate function based on whether it is a data packet or an ack packet.
+- Went through the snoop_data method which is called if the packet is a TCP packet. It keeps track of the list of holes in the sequence numbers and calls snoop_insert to cache the packets.
+- Going through the rest of the implementation and setting of ELN bit.
+
 
