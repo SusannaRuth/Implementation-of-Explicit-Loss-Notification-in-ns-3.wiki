@@ -15,4 +15,10 @@
 - Went through the snoop_data method which is called if the packet is a TCP packet. It keeps track of the list of holes in the sequence numbers and calls snoop_insert to cache the packets.
 - Going through the rest of the implementation and setting of ELN bit.
 
+### Week 2 (March 21 - 27, 2017)
 
+- Went through the remaining functions in snoop.cc. The main functionality is implemented in the functions:
+  - snoop_wless_data: It is called when a TCP packet arrives from the mobile node connected via wireless medium. It keeps track of holes in the transmission.
+  - snoop_ack: It is called when the ACK arrives from the wired link. It checks for duplicate ACK and decides whether to retransmit the packet from the snoop cache and suppress the ACK or to propagate it.
+  - snoop_wired_ack: It is called when the ACK is being sent to the mobile node. It checks the list of holes and clears the acknowledged data. It sets the ELN bit when the sequence number of the ACK corresponds to a hole.
+- Started mapping snoop.h to ns-3. Looking into the ns-3 class corresponding to LL class in ns-2 that needs to be inherited.
