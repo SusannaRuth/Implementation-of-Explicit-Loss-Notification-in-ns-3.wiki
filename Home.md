@@ -22,3 +22,17 @@
   - snoop_ack: It is called when the ACK arrives from the wired link. It checks for duplicate ACK and decides whether to retransmit the packet from the snoop cache and suppress the ACK or to propagate it.
   - snoop_wired_ack: It is called when the ACK is being sent to the mobile node. It checks the list of holes and clears the acknowledged data. It sets the ELN bit when the sequence number of the ACK corresponds to a hole.
 - Started mapping snoop.h to ns-3. Looking into the ns-3 class corresponding to LL class in ns-2 that needs to be inherited.
+
+### Week 4 (March 28 - April 03, 2017)
+
+- Mapped the following methods from ns-2 to ns-3:
+  - SnoopWiredAck ()
+  - SnoopWlessData ()
+  - SnoopAck ()
+  - SavePacket ()
+  - SnoopInsert ()
+  - HandlePacket ()
+  - WlReset ()
+  - Implemented all the SnoopHeader methods.
+- Looking into how to get the interface queue length, how the send and receive methods in net-device are called.
+- Working on mapping the other functions.
