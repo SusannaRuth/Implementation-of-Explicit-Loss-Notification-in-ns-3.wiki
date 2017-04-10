@@ -36,3 +36,10 @@
   - Implemented all the SnoopHeader methods.
 - Looking into how to get the interface queue length, how the send and receive methods in net-device are called.
 - Working on mapping the other functions.
+
+### Week 5 (April 04 - April 10, 2017)
+
+- Implemented Callbacks and Timers
+- Mapped methods from ns-2 to ns-3 except for snoopData()
+- Looking into the setting of ELN bit and adding hooks in  wifi-net-device.cc
+  
